@@ -10,7 +10,6 @@ QCU Student Planner is a web application built with frontend web technologies an
 | CSS3 | Layout, styling, and responsive presentation |
 | JavaScript | Client-side behavior and application logic |
 | Bootstrap | Responsive layout and interface components |
-| Lucide Icons | Interface iconography |
 
 ## Backend and database
 
